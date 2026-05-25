@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fanexco - Web Agency Profesional</title>
+
+    <!-- KODE UNTUK MENGGANTI LOGO TAB (FAVICON) -->
+    <link rel="icon" type="image/png" href="/logo/fanexco.png" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Config for Custom Colors -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                DEFAULT: "#1e3a8a", // blue-900
+                light: "#1d4ed8", // blue-700
+                dark: "#1e3a8a", // blue-950
+              },
+              gray: {
+                50: "#f9fafb",
+                100: "#f3f4f6",
+                800: "#1f2937",
+              },
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+    <!-- Lottie Player -->
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+    <!-- Iconify Icons -->
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #ffffff;
+      }
+
+      /* Custom Swiper Pagination Color */
+      .swiper-pagination-bullet-active {
+        background-color: #1e3a8a !important;
+      }
+    </style>
+  </head>
+  <body class="text-gray-800 antialiased overflow-x-hidden">
+    <!-- Navbar Container -->
+    <div id="navbar-placeholder"></div>
+
+    <!-- Main Content Container -->
+    <main id="main-content">
+      <div id="hero-placeholder"></div>
+      <div id="services-placeholder"></div>
+      <div id="whychooseus-placeholder"></div>
+      <div id="about-placeholder"></div>
+      <div id="pricing-placeholder"></div>
+      <div id="portfolio-placeholder"></div>
+    </main>
+
+    <!-- Footer Container -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Initialize Scripts -->
+    <script src="pricing.js"></script>
+    <script src="home.js"></script>
+  </body>
+</html>
